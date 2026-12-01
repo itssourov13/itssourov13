@@ -1,11 +1,7 @@
 {
-  "collectedAt": "2026-11-30T09:57:00.908Z",
+  "collectedAt": "2026-12-01T07:46:35.804Z",
   "contributions": {
     "monthly": [
-      {
-        "month": "2025-12",
-        "total": 0
-      },
       {
         "month": "2026-01",
         "total": 0
@@ -49,6 +45,10 @@
       {
         "month": "2026-11",
         "total": 209
+      },
+      {
+        "month": "2026-12",
+        "total": 0
       }
     ],
     "total": 793,
@@ -1621,6 +1621,10 @@
         [
           0,
           0
+        ],
+        [
+          0,
+          0
         ]
       ]
     ]
@@ -1774,7 +1778,7 @@
       "forks": 0,
       "language": "TypeScript",
       "name": "bd-admission-app",
-      "pushedAt": "2026-11-29T22:00:34Z",
+      "pushedAt": "2026-12-01T05:34:01Z",
       "release": null,
       "stars": 2,
       "topics": [
@@ -1790,7 +1794,7 @@
       "forks": 0,
       "language": "Python",
       "name": "my-awesome-projects",
-      "pushedAt": "2026-11-29T20:36:14Z",
+      "pushedAt": "2026-12-01T02:16:34Z",
       "release": null,
       "stars": 2,
       "topics": [],
@@ -1804,7 +1808,7 @@
       "forks": 0,
       "language": "TypeScript",
       "name": "hackerai-main",
-      "pushedAt": "2026-11-29T15:40:58Z",
+      "pushedAt": "2026-11-30T19:27:35Z",
       "release": null,
       "stars": 5,
       "topics": [],
@@ -1900,8 +1904,8 @@
     "activeRepos90d": 22,
     "followers": 3,
     "momentum": {
-      "last30": 209,
-      "prev30": 408
+      "last30": 202,
+      "prev30": 415
     },
     "publicRepos": 32,
     "totalContributions": 793,
