@@ -2,28 +2,28 @@
   "repos": [
     {
       "archived": false,
-      "createdAt": "2026-10-28T09:51:14Z",
+      "createdAt": "2026-07-26T06:23:29Z",
       "defaultBranch": "main",
-      "description": "An offline-first Android app for practicing university admission questions in Bangladesh, organized by university and admission unit.",
+      "description": "Official HackerAi - \"Production-grade AI-powered cybersecurity assistant with autonomous pentesting agents, secure sandboxes, real-time collaboration, and modern SaaS architecture.\"",
       "fork": false,
       "forks": 0,
-      "fullName": "itssourov13/bd-admission-app",
+      "fullName": "itssourov13/hackerai-main",
       "languages": {
-        "CSS": 59,
-        "JavaScript": 185250,
-        "Python": 55785,
-        "TypeScript": 1295931
+        "CSS": 12261,
+        "Dockerfile": 15996,
+        "HTML": 4249,
+        "JavaScript": 98140,
+        "Rust": 115957,
+        "Shell": 2647,
+        "TypeScript": 12939851
       },
-      "license": "Apache-2.0",
-      "name": "bd-admission-app",
+      "name": "hackerai-main",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-12-01T05:34:01Z",
-      "stars": 2,
-      "topics": [
-        "typescript"
-      ],
-      "updatedAt": "2026-11-07T13:15:47Z",
-      "url": "https://github.com/itssourov13/bd-admission-app",
+      "pushedAt": "2026-12-02T02:56:40Z",
+      "stars": 5,
+      "topics": [],
+      "updatedAt": "2026-11-12T22:02:20Z",
+      "url": "https://github.com/itssourov13/hackerai-main",
       "visibility": "public"
     },
     {
@@ -42,7 +42,7 @@
       },
       "name": "my-awesome-projects",
       "primaryLanguage": "Python",
-      "pushedAt": "2026-12-01T02:16:34Z",
+      "pushedAt": "2026-12-02T02:43:25Z",
       "stars": 2,
       "topics": [],
       "updatedAt": "2026-11-12T08:17:18Z",
@@ -51,28 +51,28 @@
     },
     {
       "archived": false,
-      "createdAt": "2026-07-26T06:23:29Z",
+      "createdAt": "2026-10-28T09:51:14Z",
       "defaultBranch": "main",
-      "description": "Official HackerAi - \"Production-grade AI-powered cybersecurity assistant with autonomous pentesting agents, secure sandboxes, real-time collaboration, and modern SaaS architecture.\"",
+      "description": "An offline-first Android app for practicing university admission questions in Bangladesh, organized by university and admission unit.",
       "fork": false,
       "forks": 0,
-      "fullName": "itssourov13/hackerai-main",
+      "fullName": "itssourov13/bd-admission-app",
       "languages": {
-        "CSS": 12261,
-        "Dockerfile": 15996,
-        "HTML": 4249,
-        "JavaScript": 98140,
-        "Rust": 115957,
-        "Shell": 2647,
-        "TypeScript": 12939851
+        "CSS": 59,
+        "JavaScript": 258916,
+        "Python": 55785,
+        "TypeScript": 1847433
       },
-      "name": "hackerai-main",
+      "license": "Apache-2.0",
+      "name": "bd-admission-app",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-11-30T19:27:35Z",
-      "stars": 5,
-      "topics": [],
-      "updatedAt": "2026-11-12T22:02:20Z",
-      "url": "https://github.com/itssourov13/hackerai-main",
+      "pushedAt": "2026-12-01T09:05:10Z",
+      "stars": 2,
+      "topics": [
+        "typescript"
+      ],
+      "updatedAt": "2026-11-07T13:15:47Z",
+      "url": "https://github.com/itssourov13/bd-admission-app",
       "visibility": "public"
     },
     {
@@ -91,7 +91,7 @@
       },
       "name": "itssourov13",
       "primaryLanguage": "TypeScript",
-      "pushedAt": "2026-11-30T11:30:20Z",
+      "pushedAt": "2026-12-01T07:46:38Z",
       "stars": 3,
       "topics": [],
       "updatedAt": "2026-11-12T09:25:25Z",
