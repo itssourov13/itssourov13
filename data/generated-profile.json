@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-05T18:08:21.045Z",
+  "collectedAt": "2026-12-06T08:57:37.969Z",
   "contributions": {
     "monthly": [
       {
@@ -53,36 +53,6 @@
     ],
     "total": 867,
     "weeks": [
-      [
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ]
-      ],
       [
         [
           0,
@@ -1642,54 +1612,60 @@
           11,
           2
         ]
+      ],
+      [
+        [
+          0,
+          0
+        ]
       ]
     ]
   },
   "edges": [
     [
       0,
-      4,
+      2,
       "language",
       "Python"
     ],
     [
-      2,
       3,
+      4,
       "language",
       "TypeScript"
     ],
     [
-      2,
+      3,
       5,
       "language",
       "TypeScript"
     ],
     [
-      2,
+      3,
       6,
       "language",
       "TypeScript"
     ],
     [
-      2,
+      3,
       7,
       "language",
       "TypeScript"
     ],
     [
-      3,
+      4,
       5,
       "language",
       "TypeScript"
     ],
     [
-      3,
+      4,
       6,
       "language",
       "TypeScript"
     ],
     [
-      3,
+      4,
       7,
       "language",
       "TypeScript"
@@ -1729,7 +1705,7 @@
       "url": "https://github.com/itssourov13/passhunter"
     },
     {
-      "activity": "active",
+      "activity": "recent",
       "archived": false,
       "createdAt": "2026-08-30T05:44:38Z",
       "description": "CYBEROS — An extensible cybersecurity platform for offensive security, defensive security, security research, automation, and AI-driven security operations.",
@@ -1789,12 +1765,26 @@
     {
       "activity": "active",
       "archived": false,
+      "createdAt": "2026-10-25T12:08:04Z",
+      "description": "A visual portfolio showcasing my software, cybersecurity, web development, and creative projects with project details and live demos.",
+      "forks": 0,
+      "language": "Python",
+      "name": "my-awesome-projects",
+      "pushedAt": "2026-12-06T07:40:18Z",
+      "release": null,
+      "stars": 2,
+      "topics": [],
+      "url": "https://github.com/itssourov13/my-awesome-projects"
+    },
+    {
+      "activity": "active",
+      "archived": false,
       "createdAt": "2026-10-28T09:51:14Z",
       "description": "An offline-first Android app for practicing university admission questions in Bangladesh, organized by university and admission unit.",
       "forks": 1,
       "language": "TypeScript",
       "name": "bd-admission-app",
-      "pushedAt": "2026-12-05T16:30:24Z",
+      "pushedAt": "2026-12-06T06:49:41Z",
       "release": null,
       "stars": 2,
       "topics": [
@@ -1815,20 +1805,6 @@
       "stars": 5,
       "topics": [],
       "url": "https://github.com/itssourov13/hackerai-main"
-    },
-    {
-      "activity": "active",
-      "archived": false,
-      "createdAt": "2026-10-25T12:08:04Z",
-      "description": "A visual portfolio showcasing my software, cybersecurity, web development, and creative projects with project details and live demos.",
-      "forks": 0,
-      "language": "Python",
-      "name": "my-awesome-projects",
-      "pushedAt": "2026-12-04T20:55:37Z",
-      "release": null,
-      "stars": 2,
-      "topics": [],
-      "url": "https://github.com/itssourov13/my-awesome-projects"
     },
     {
       "activity": "active",
@@ -1908,9 +1884,9 @@
   "scene": [
     "passhunter",
     "cyberos",
+    "my-awesome-projects",
     "bd-admission-app",
     "hackerai-main",
-    "my-awesome-projects",
     "personal-website-test",
     "claude-personal-website",
     "personal-website-pentest"
@@ -1920,8 +1896,8 @@
     "activeRepos90d": 22,
     "followers": 3,
     "momentum": {
-      "last30": 232,
-      "prev30": 409
+      "last30": 224,
+      "prev30": 412
     },
     "publicRepos": 32,
     "totalContributions": 867,
