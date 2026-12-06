@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-06T08:57:37.969Z",
+  "collectedAt": "2026-12-06T17:58:18.737Z",
   "contributions": {
     "monthly": [
       {
@@ -48,10 +48,10 @@
       },
       {
         "month": "2026-12",
-        "total": 57
+        "total": 58
       }
     ],
-    "total": 867,
+    "total": 868,
     "weeks": [
       [
         [
@@ -1615,8 +1615,8 @@
       ],
       [
         [
-          0,
-          0
+          1,
+          1
         ]
       ]
     ]
@@ -1624,48 +1624,48 @@
   "edges": [
     [
       0,
-      2,
+      4,
       "language",
       "Python"
     ],
     [
+      2,
       3,
-      4,
       "language",
       "TypeScript"
     ],
     [
-      3,
+      2,
       5,
       "language",
       "TypeScript"
     ],
     [
-      3,
+      2,
       6,
       "language",
       "TypeScript"
     ],
     [
-      3,
+      2,
       7,
       "language",
       "TypeScript"
     ],
     [
-      4,
+      3,
       5,
       "language",
       "TypeScript"
     ],
     [
-      4,
+      3,
       6,
       "language",
       "TypeScript"
     ],
     [
-      4,
+      3,
       7,
       "language",
       "TypeScript"
@@ -1765,16 +1765,16 @@
     {
       "activity": "active",
       "archived": false,
-      "createdAt": "2026-10-25T12:08:04Z",
-      "description": "A visual portfolio showcasing my software, cybersecurity, web development, and creative projects with project details and live demos.",
+      "createdAt": "2026-07-26T06:23:29Z",
+      "description": "Official HackerAi - \"Production-grade AI-powered cybersecurity assistant with autonomous pentesting agents, secure sandboxes, real-time collaboration, and modern SaaS architecture.\"",
       "forks": 0,
-      "language": "Python",
-      "name": "my-awesome-projects",
-      "pushedAt": "2026-12-06T07:40:18Z",
+      "language": "TypeScript",
+      "name": "hackerai-main",
+      "pushedAt": "2026-12-06T15:46:38Z",
       "release": null,
-      "stars": 2,
+      "stars": 5,
       "topics": [],
-      "url": "https://github.com/itssourov13/my-awesome-projects"
+      "url": "https://github.com/itssourov13/hackerai-main"
     },
     {
       "activity": "active",
@@ -1784,7 +1784,7 @@
       "forks": 1,
       "language": "TypeScript",
       "name": "bd-admission-app",
-      "pushedAt": "2026-12-06T06:49:41Z",
+      "pushedAt": "2026-12-06T11:26:29Z",
       "release": null,
       "stars": 2,
       "topics": [
@@ -1795,16 +1795,16 @@
     {
       "activity": "active",
       "archived": false,
-      "createdAt": "2026-07-26T06:23:29Z",
-      "description": "Official HackerAi - \"Production-grade AI-powered cybersecurity assistant with autonomous pentesting agents, secure sandboxes, real-time collaboration, and modern SaaS architecture.\"",
+      "createdAt": "2026-10-25T12:08:04Z",
+      "description": "A visual portfolio showcasing my software, cybersecurity, web development, and creative projects with project details and live demos.",
       "forks": 0,
-      "language": "TypeScript",
-      "name": "hackerai-main",
-      "pushedAt": "2026-12-05T15:45:00Z",
+      "language": "Python",
+      "name": "my-awesome-projects",
+      "pushedAt": "2026-12-06T07:40:18Z",
       "release": null,
-      "stars": 5,
+      "stars": 2,
       "topics": [],
-      "url": "https://github.com/itssourov13/hackerai-main"
+      "url": "https://github.com/itssourov13/my-awesome-projects"
     },
     {
       "activity": "active",
@@ -1884,9 +1884,9 @@
   "scene": [
     "passhunter",
     "cyberos",
-    "my-awesome-projects",
-    "bd-admission-app",
     "hackerai-main",
+    "bd-admission-app",
+    "my-awesome-projects",
     "personal-website-test",
     "claude-personal-website",
     "personal-website-pentest"
@@ -1896,11 +1896,11 @@
     "activeRepos90d": 22,
     "followers": 3,
     "momentum": {
-      "last30": 224,
+      "last30": 225,
       "prev30": 412
     },
     "publicRepos": 32,
-    "totalContributions": 867,
+    "totalContributions": 868,
     "totalStars": 86
   },
   "status": "ok",
