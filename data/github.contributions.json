@@ -1,6 +1,6 @@
 {
   "calendar": {
-    "total": 868,
+    "total": 884,
     "weeks": [
       [
         {
@@ -2284,7 +2284,7 @@
           "weekday": 5
         },
         {
-          "count": 11,
+          "count": 14,
           "date": "2026-12-05",
           "level": 2,
           "weekday": 6
@@ -2292,16 +2292,22 @@
       ],
       [
         {
-          "count": 1,
+          "count": 11,
           "date": "2026-12-06",
-          "level": 1,
+          "level": 2,
           "weekday": 0
         },
         {
-          "count": 0,
+          "count": 3,
           "date": "2026-12-07",
-          "level": 0,
+          "level": 1,
           "weekday": 1
+        },
+        {
+          "count": 0,
+          "date": "2026-12-08",
+          "level": 0,
+          "weekday": 2
         }
       ]
     ]
