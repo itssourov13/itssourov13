@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-10T06:55:56.068Z",
+  "collectedAt": "2026-12-11T02:43:31.277Z",
   "contributions": {
     "monthly": [
       {
@@ -1633,6 +1633,10 @@
         [
           0,
           0
+        ],
+        [
+          0,
+          0
         ]
       ]
     ]
@@ -1640,30 +1644,30 @@
   "edges": [
     [
       0,
-      2,
+      3,
       "language",
       "Python"
     ],
     [
-      3,
+      2,
       4,
       "language",
       "TypeScript"
     ],
     [
-      3,
+      2,
       5,
       "language",
       "TypeScript"
     ],
     [
-      3,
+      2,
       6,
       "language",
       "TypeScript"
     ],
     [
-      3,
+      2,
       7,
       "language",
       "TypeScript"
@@ -1781,30 +1785,30 @@
     {
       "activity": "active",
       "archived": false,
-      "createdAt": "2026-10-25T12:08:04Z",
-      "description": "A visual portfolio showcasing my software, cybersecurity, web development, and creative projects with project details and live demos.",
-      "forks": 0,
-      "language": "Python",
-      "name": "my-awesome-projects",
-      "pushedAt": "2026-12-10T03:11:02Z",
-      "release": null,
-      "stars": 2,
-      "topics": [],
-      "url": "https://github.com/itssourov13/my-awesome-projects"
-    },
-    {
-      "activity": "active",
-      "archived": false,
       "createdAt": "2026-07-26T06:23:29Z",
       "description": "Official HackerAi - \"Production-grade AI-powered cybersecurity assistant with autonomous pentesting agents, secure sandboxes, real-time collaboration, and modern SaaS architecture.\"",
       "forks": 0,
       "language": "TypeScript",
       "name": "hackerai-main",
-      "pushedAt": "2026-12-09T21:17:41Z",
+      "pushedAt": "2026-12-10T23:01:42Z",
       "release": null,
       "stars": 5,
       "topics": [],
       "url": "https://github.com/itssourov13/hackerai-main"
+    },
+    {
+      "activity": "active",
+      "archived": false,
+      "createdAt": "2026-10-25T12:08:04Z",
+      "description": "A visual portfolio showcasing my software, cybersecurity, web development, and creative projects with project details and live demos.",
+      "forks": 0,
+      "language": "Python",
+      "name": "my-awesome-projects",
+      "pushedAt": "2026-12-10T22:53:33Z",
+      "release": null,
+      "stars": 2,
+      "topics": [],
+      "url": "https://github.com/itssourov13/my-awesome-projects"
     },
     {
       "activity": "active",
@@ -1900,8 +1904,8 @@
   "scene": [
     "passhunter",
     "cyberos",
-    "my-awesome-projects",
     "hackerai-main",
+    "my-awesome-projects",
     "bd-admission-app",
     "personal-website-test",
     "claude-personal-website",
@@ -1912,8 +1916,8 @@
     "activeRepos90d": 22,
     "followers": 3,
     "momentum": {
-      "last30": 226,
-      "prev30": 385
+      "last30": 223,
+      "prev30": 376
     },
     "publicRepos": 32,
     "totalContributions": 884,
