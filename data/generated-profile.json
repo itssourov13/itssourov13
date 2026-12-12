@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T02:43:31.277Z",
+  "collectedAt": "2026-12-12T02:34:45.705Z",
   "contributions": {
     "monthly": [
       {
@@ -1637,6 +1637,10 @@
         [
           0,
           0
+        ],
+        [
+          0,
+          0
         ]
       ]
     ]
@@ -1790,7 +1794,7 @@
       "forks": 0,
       "language": "TypeScript",
       "name": "hackerai-main",
-      "pushedAt": "2026-12-10T23:01:42Z",
+      "pushedAt": "2026-12-11T23:41:59Z",
       "release": null,
       "stars": 5,
       "topics": [],
@@ -1804,7 +1808,7 @@
       "forks": 0,
       "language": "Python",
       "name": "my-awesome-projects",
-      "pushedAt": "2026-12-10T22:53:33Z",
+      "pushedAt": "2026-12-11T15:14:01Z",
       "release": null,
       "stars": 2,
       "topics": [],
@@ -1841,7 +1845,7 @@
       "url": "https://github.com/itssourov13/personal-website-test"
     },
     {
-      "activity": "active",
+      "activity": "recent",
       "archived": false,
       "createdAt": "2026-09-16T16:39:38Z",
       "description": "Sourov Mondol — Demo Personal website, portfolio, research, ideas, and engineering.",
@@ -1916,8 +1920,8 @@
     "activeRepos90d": 22,
     "followers": 3,
     "momentum": {
-      "last30": 223,
-      "prev30": 376
+      "last30": 205,
+      "prev30": 375
     },
     "publicRepos": 32,
     "totalContributions": 884,
