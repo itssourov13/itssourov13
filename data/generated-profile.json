@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-12T02:34:45.705Z",
+  "collectedAt": "2026-12-13T01:16:09.904Z",
   "contributions": {
     "monthly": [
       {
@@ -48,41 +48,11 @@
       },
       {
         "month": "2026-12",
-        "total": 74
+        "total": 77
       }
     ],
-    "total": 884,
+    "total": 887,
     "weeks": [
-      [
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          0
-        ]
-      ],
       [
         [
           0,
@@ -1639,6 +1609,12 @@
           0
         ],
         [
+          3,
+          1
+        ]
+      ],
+      [
+        [
           0,
           0
         ]
@@ -1648,13 +1624,13 @@
   "edges": [
     [
       0,
-      3,
+      4,
       "language",
       "Python"
     ],
     [
       2,
-      4,
+      3,
       "language",
       "TypeScript"
     ],
@@ -1677,19 +1653,19 @@
       "TypeScript"
     ],
     [
-      4,
+      3,
       5,
       "language",
       "TypeScript"
     ],
     [
-      4,
+      3,
       6,
       "language",
       "TypeScript"
     ],
     [
-      4,
+      3,
       7,
       "language",
       "TypeScript"
@@ -1794,25 +1770,11 @@
       "forks": 0,
       "language": "TypeScript",
       "name": "hackerai-main",
-      "pushedAt": "2026-12-11T23:41:59Z",
+      "pushedAt": "2026-12-12T22:25:39Z",
       "release": null,
       "stars": 5,
       "topics": [],
       "url": "https://github.com/itssourov13/hackerai-main"
-    },
-    {
-      "activity": "active",
-      "archived": false,
-      "createdAt": "2026-10-25T12:08:04Z",
-      "description": "A visual portfolio showcasing my software, cybersecurity, web development, and creative projects with project details and live demos.",
-      "forks": 0,
-      "language": "Python",
-      "name": "my-awesome-projects",
-      "pushedAt": "2026-12-11T15:14:01Z",
-      "release": null,
-      "stars": 2,
-      "topics": [],
-      "url": "https://github.com/itssourov13/my-awesome-projects"
     },
     {
       "activity": "active",
@@ -1822,7 +1784,7 @@
       "forks": 1,
       "language": "TypeScript",
       "name": "bd-admission-app",
-      "pushedAt": "2026-12-07T13:43:20Z",
+      "pushedAt": "2026-12-12T21:56:18Z",
       "release": null,
       "stars": 2,
       "topics": [
@@ -1832,6 +1794,20 @@
     },
     {
       "activity": "active",
+      "archived": false,
+      "createdAt": "2026-10-25T12:08:04Z",
+      "description": "A visual portfolio showcasing my software, cybersecurity, web development, and creative projects with project details and live demos.",
+      "forks": 0,
+      "language": "Python",
+      "name": "my-awesome-projects",
+      "pushedAt": "2026-12-12T09:40:12Z",
+      "release": null,
+      "stars": 2,
+      "topics": [],
+      "url": "https://github.com/itssourov13/my-awesome-projects"
+    },
+    {
+      "activity": "recent",
       "archived": false,
       "createdAt": "2026-09-17T15:59:42Z",
       "description": "Personal website . Build with Next js.",
@@ -1909,8 +1885,8 @@
     "passhunter",
     "cyberos",
     "hackerai-main",
-    "my-awesome-projects",
     "bd-admission-app",
+    "my-awesome-projects",
     "personal-website-test",
     "claude-personal-website",
     "personal-website-pentest"
@@ -1920,11 +1896,11 @@
     "activeRepos90d": 22,
     "followers": 3,
     "momentum": {
-      "last30": 205,
-      "prev30": 375
+      "last30": 198,
+      "prev30": 358
     },
     "publicRepos": 32,
-    "totalContributions": 884,
+    "totalContributions": 887,
     "totalStars": 86
   },
   "status": "ok",
