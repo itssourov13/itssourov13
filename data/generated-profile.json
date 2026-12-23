@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T22:08:16.644Z",
+  "collectedAt": "2026-12-23T07:20:50.189Z",
   "contributions": {
     "monthly": [
       {
@@ -1625,6 +1625,10 @@
         [
           0,
           0
+        ],
+        [
+          0,
+          0
         ]
       ]
     ]
@@ -1632,30 +1636,30 @@
   "edges": [
     [
       0,
-      3,
+      2,
       "language",
       "Python"
     ],
     [
-      2,
+      3,
       4,
       "language",
       "TypeScript"
     ],
     [
-      2,
+      3,
       5,
       "language",
       "TypeScript"
     ],
     [
-      2,
+      3,
       6,
       "language",
       "TypeScript"
     ],
     [
-      2,
+      3,
       7,
       "language",
       "TypeScript"
@@ -1773,6 +1777,20 @@
     {
       "activity": "active",
       "archived": false,
+      "createdAt": "2026-10-25T12:08:04Z",
+      "description": "A visual portfolio showcasing my software, cybersecurity, web development, and creative projects with project details and live demos.",
+      "forks": 0,
+      "language": "Python",
+      "name": "my-awesome-projects",
+      "pushedAt": "2026-12-22T23:12:13Z",
+      "release": null,
+      "stars": 2,
+      "topics": [],
+      "url": "https://github.com/itssourov13/my-awesome-projects"
+    },
+    {
+      "activity": "active",
+      "archived": false,
       "createdAt": "2026-07-26T06:23:29Z",
       "description": "Official HackerAi - \"Production-grade AI-powered cybersecurity assistant with autonomous pentesting agents, secure sandboxes, real-time collaboration, and modern SaaS architecture.\"",
       "forks": 0,
@@ -1783,20 +1801,6 @@
       "stars": 5,
       "topics": [],
       "url": "https://github.com/itssourov13/hackerai-main"
-    },
-    {
-      "activity": "active",
-      "archived": false,
-      "createdAt": "2026-10-25T12:08:04Z",
-      "description": "A visual portfolio showcasing my software, cybersecurity, web development, and creative projects with project details and live demos.",
-      "forks": 0,
-      "language": "Python",
-      "name": "my-awesome-projects",
-      "pushedAt": "2026-12-22T14:09:52Z",
-      "release": null,
-      "stars": 2,
-      "topics": [],
-      "url": "https://github.com/itssourov13/my-awesome-projects"
     },
     {
       "activity": "active",
@@ -1892,8 +1896,8 @@
   "scene": [
     "passhunter",
     "cyberos",
-    "hackerai-main",
     "my-awesome-projects",
+    "hackerai-main",
     "personal-website-pentest",
     "bd-admission-app",
     "personal-website-test",
@@ -1904,8 +1908,8 @@
     "activeRepos90d": 20,
     "followers": 3,
     "momentum": {
-      "last30": 110,
-      "prev30": 327
+      "last30": 109,
+      "prev30": 317
     },
     "publicRepos": 32,
     "totalContributions": 889,
