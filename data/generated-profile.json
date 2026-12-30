@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-29T22:45:46.732Z",
+  "collectedAt": "2026-12-30T08:00:21.358Z",
   "contributions": {
     "monthly": [
       {
@@ -1625,6 +1625,10 @@
         [
           0,
           0
+        ],
+        [
+          0,
+          0
         ]
       ]
     ]
@@ -1794,7 +1798,7 @@
       "name": "hackerai-main",
       "pushedAt": "2026-12-29T15:11:31Z",
       "release": null,
-      "stars": 5,
+      "stars": 6,
       "topics": [],
       "url": "https://github.com/itssourov13/hackerai-main"
     },
@@ -1904,12 +1908,12 @@
     "activeRepos90d": 20,
     "followers": 3,
     "momentum": {
-      "last30": 80,
-      "prev30": 247
+      "last30": 79,
+      "prev30": 226
     },
     "publicRepos": 32,
     "totalContributions": 889,
-    "totalStars": 86
+    "totalStars": 87
   },
   "status": "ok",
   "world": {
